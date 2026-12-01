@@ -1,0 +1,6 @@
+streamlit>=1.28
+pandas
+plotly
+openpyxl
+reportlab
+python-docx
